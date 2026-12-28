@@ -1,12 +1,12 @@
-# Headache Tracker Terms of Use
+# Migraine Mitigator Terms of Use
 
 Effective date: December 28, 2026
 
-These terms cover your use of the Headache Tracker app, published by Conrad Grant ("we"). By using the app, you agree to them. If you don't agree, please don't use the app.
+These terms cover your use of the Migraine Mitigator app, published by Conrad Grant ("we"). By using the app, you agree to them. If you don't agree, please don't use the app.
 
 ## This is not medical advice
 
-Headache Tracker helps you record headaches and look for patterns. It doesn't diagnose, treat or prevent any condition, and it isn't a medical device.
+Migraine Mitigator helps you record headaches and look for patterns. It doesn't diagnose, treat or prevent any condition, and it isn't a medical device.
 
 - Patterns the app finds are not proof of a cause. They can be wrong or due to chance, especially with little data.
 - Alerts can be wrong, late or missing. Don't rely on them for your health or safety.

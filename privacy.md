@@ -1,8 +1,8 @@
-# Headache Tracker Privacy Policy
+# Migraine Mitigator Privacy Policy
 
 Effective date: December 28, 2026
 
-Headache Tracker is published by Conrad Grant ("we"). This policy explains what the app does with your information.
+Migraine Mitigator is published by Conrad Grant ("we"). This policy explains what the app does with your information.
 
 ## The short version
 
@@ -15,8 +15,10 @@ Headache Tracker is published by Conrad Grant ("we"). This policy explains what 
 
 - **Headache logs:** the day, how bad it was, and when you logged it.
 - **Daily check-ins:** alcohol, skipped meals and high stress, if you answer.
-- **Weather and pollen** for each day, with the location they were fetched for.
+- **Your location and the pollen** for each day.
 - **Your settings**, such as your alert time.
+
+Weather isn't saved. The app keeps it in memory for a short time and downloads it from Apple again when needed.
 
 The app uses this to look for patterns in your headaches and to warn you about possible triggers. This all happens on your phone. We don't run a server that receives it.
 
@@ -26,7 +28,7 @@ If you back up your phone with iCloud or a computer, that backup may include the
 
 With your permission, the app uses your location to get local weather and pollen. Your coordinates are sent to:
 
-- **Apple**, for weather and to show the name of your area.
+- **Apple**, for weather and to show the name of your area. This includes the saved locations and dates of days you logged, to get past weather.
 - **Google**, for pollen.
 
 As with any internet request, they also receive technical details such as your IP address. We don't send them your headache logs, check-ins or sleep.
@@ -54,7 +56,7 @@ Alerts are created on your phone. They may mention a trigger or a medicine, and 
 
 ## Backups you make
 
-"Save a backup" creates a file with your headache logs, check-ins, weather and locations. It doesn't include pollen. You choose where it goes. The file isn't encrypted by the app, so keep it somewhere private.
+"Save a backup" creates a file with your headache logs, check-ins and locations. It doesn't include weather or pollen. You choose where it goes. The file isn't encrypted by the app, so keep it somewhere private.
 
 ## Keeping and deleting your information
 
