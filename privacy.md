@@ -54,11 +54,11 @@ Alerts are created on your phone. They may mention a trigger or a medicine, and 
 
 ## Backups you make
 
-"Save a backup" creates a file with your headache logs, check-ins, weather, pollen and locations. You choose where it goes. The file isn't encrypted by the app, so keep it somewhere private.
+"Save a backup" creates a file with your headache logs, check-ins, weather and locations. It doesn't include pollen. You choose where it goes. The file isn't encrypted by the app, so keep it somewhere private.
 
 ## Keeping and deleting your information
 
-Your information stays on your phone until you delete it.
+Your information stays on your phone until you delete it, except pollen. Pollen forecasts are deleted after 24 hours and each day's pollen after 365 days. This happens the next time the app opens or refreshes.
 
 - **Delete a headache log:** open that day in History and tap Remove entry.
 - **Delete a check-in:** tap the selected answers again to clear them.
